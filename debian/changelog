@@ -1,3 +1,12 @@
+gst-plugins-bad1.0 (1.24.6-1deepin16) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-125734 (medium) - mxfdemux: Use unsigned integers
+    in more places and don't truncate 64 bit integers   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /commit/deae6cd42e880a7409d897e92d152240ae5db666
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 28 Nov 2026 08:34:42 +0800
+
 gst-plugins-bad1.0 (1.24.6-1deepin15) unstable; urgency=medium
 
   * fix(cve): CVE-2026-12892 (medium) - h264parse: Check for enough
