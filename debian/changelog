@@ -56,6 +56,18 @@ gst-plugins-bad1.0 (1.24.6-1deepin15) unstable; urgency=medium
     /commit/6bbc7ec1497d10efc1c3aed44a67d662ce82d7ba,https://gitlab.free
     desktop.org/gstreamer/gstreamer/-
     /commit/6b4bfe2ad0576abae38116fca3ffb00a7fb99b84
+  * fix(cve): CVE-2026-100231 (medium) - asfmux: Fix header size
+    calculation for non-BMP characters in string tags   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /commit/3122936a3c21c287809042a3b0087a858dc0a904
+  * fix(cve): CVE-2026-135215 (unknown) - libde265dec: Do not wrap
+    around when reading NAL sizes   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13440.patch
+  * fix(cve): CVE-2026-135217 (high) - uridownloader, adaptivedemux:
+    Restrict URI schemes from manifests   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13427
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Sep 2026 05:43:28 +0800
 
