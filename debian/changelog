@@ -68,6 +68,10 @@ gst-plugins-bad1.0 (1.24.6-1deepin15) unstable; urgency=medium
     Restrict URI schemes from manifests   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13427
+  * fix(cve): CVE-2026-125674 (low) - tsdemux: Keep section header
+    reference alive until last usage   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13439
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Sep 2026 05:43:28 +0800
 
