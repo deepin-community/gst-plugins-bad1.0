@@ -72,6 +72,10 @@ gst-plugins-bad1.0 (1.24.6-1deepin15) unstable; urgency=medium
     reference alive until last usage   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13439
+  * fix(cve): CVE-2026-116611 (medium) - vmnc: Drop colour cursor on
+    pixel format change   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13001
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Sep 2026 05:43:28 +0800
 
