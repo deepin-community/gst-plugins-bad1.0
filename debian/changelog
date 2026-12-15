@@ -76,6 +76,10 @@ gst-plugins-bad1.0 (1.24.6-1deepin15) unstable; urgency=medium
     pixel format change   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13001
+  * fix(cve): CVE-2026-145196 (unknown) - h264parser: Reject NAL units
+    shorter than their header   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13446
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Sep 2026 05:43:28 +0800
 
